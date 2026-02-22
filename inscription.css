@@ -1,0 +1,89 @@
+body{
+    background-image:url("img4.png");
+    background-size: 1150px;
+}
+
+h1{
+
+    font-style: italic;
+    color: rgb(7, 7, 59);
+    box-shadow: 3cap;
+    flex-wrap: wrap;
+}
+
+ul{
+    list-style: none;
+    display: flex; 
+    gap: 50px;  
+}
+.link{
+    margin-right: 6%;
+    flex-wrap: wrap;
+}
+
+.link2{
+    margin-left: 58%;
+    flex-wrap: wrap;
+}
+
+.link a{
+text-decoration: none;
+color: rgb(71, 5, 45);
+font-size: 25px;
+
+
+}
+
+nav{
+    color:rgb(128, 128, 237);
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+ button{
+    border-radius: 5px;
+    border: none;
+    background-image:url("img4.png") ;
+    color:rgb(71, 5, 45) ;
+    cursor: pointer;
+    width: 110px;
+    height: 30px;
+    font-size: 23px;
+}
+
+#form{
+     margin:auto;
+    width:400px;
+    padding: 3%;
+ border: 2px solid #007BFF;
+    border-radius: 5px; 
+    flex-wrap: wrap;
+    background-color: #f0f8ff; 
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+    display: flex;
+}
+
+#name , #email , #mot{
+    width: 300px;           
+  padding: 5px 10px;      
+  border: 2px solid #007BFF;
+  border-radius: 5px;     
+  background-color: #f0f8ff; 
+  color: #333;            
+  font-size: 16px;        
+  cursor: pointer; 
+
+}
+
+h2{
+    text-align: center;
+    color:rgb(71, 5, 45) ;
+}
+
+footer{
+    position: absolute;
+    bottom: 2%;
+    right: 5%;
+    flex-wrap: wrap;
+}
